@@ -15,10 +15,10 @@ Computer Science graduate building complete web products — from database and A
 
 **Frontend:** React · Next.js · TypeScript · Vite · Tailwind CSS · Bootstrap · Three.js · Electron
 **Backend:** Node.js · Express · REST APIs · Socket.IO · JWT Auth · Argon2id · Email OTP · RBAC
-**Database & Tools:** PostgreSQL · Drizzle ORM · pgvector · Redis · BullMQ · SQLite · Docker
+**Database & Tools:** PostgreSQL · MySQL · Prisma ORM · Drizzle ORM · pgvector · Redis · BullMQ · SQLite · Docker
 **AI & Automation:** Google Gemini · Groq · RAG (PDF Q&A) · WhatsApp Automation · Python Automation
 **Payments:** Stripe · Safepay · Webhook Verification · Subscription Billing
-**DevOps:** Linux Server Administration · Cloudflare Tunnel · Domain & Hosting · Git & GitHub
+**DevOps:** Linux Server Administration · Cloudflare Tunnel · Vercel · Domain & Hosting · Git & GitHub
 **Blockchain & Security:** Solidity · Remix IDE · MetaMask · Cybersecurity Basics · CCNA Fundamentals
 
 ## 🚀 Featured Projects
@@ -42,6 +42,18 @@ Single-clinic booking portal: patients choose service, doctor and time slot, the
 ### 🖥️ DeskPilot AI — Local Desktop AI Agent
 Windows desktop AI agent that operates the computer by text and voice commands — clicking, typing, scrolling, opening apps. Uses Gemini, Groq (Whisper voice) and NVIDIA APIs with the user's own key; no backend server, keys encrypted locally. Approval before risky actions, emergency stop, screen-only Watch mode, Roman Urdu commands and saved routines.
 `Electron` `React` `TypeScript` `Gemini` `Groq` `NVIDIA NIM` `Windows UI Automation`
+
+### 💊 Pharmacy POS — Pharmacy Management & Point of Sale
+Complete pharmacy POS and management system: sell by barcode, name, formula or symptom search with FEFO batch selection so expired stock never sells, box/strip/tablet units, held bills and dose slips. Stock, purchases, khata (customer/supplier credit), expiry alerts, reports, cash drawer closing, role-based staff permissions and WhatsApp reminders for dues and expiry.
+`React` `Vite` `TypeScript` `Express` `PostgreSQL` `Redis` `Docker`
+
+### 🏋️ Gym Management SaaS — Multi-Gym CRM
+Multi-gym SaaS where a Super Admin creates each gym with its owner login, including expiring demo gyms with sample data, and every gym sees only its own data. Members, membership plans, QR check-in, payments, leads CRM, conversations inbox, visit bookings, automation workflows, classes, shop, equipment and leaderboard, plus a public gym page and a password-free member card link.
+`React` `Vite` `TypeScript` `Express` `PostgreSQL` `Docker`
+
+### 🎓 School / Institute Management Portal
+Institute and school admin portal with students & admissions, academics, attendance, fee management, exams & test maker, HR & payroll, finance & accounts, WhatsApp communication, campus & transport, inventory & library and reports. Free-trial licensing with quotas, a demo mode that runs without a database, and deployment on Vercel or AWS Amplify.
+`Next.js` `React` `Prisma` `MySQL`
 
 ### 📺 IPTV Streaming Web Platform
 Responsive IPTV streaming platform with user login, WhatsApp messaging, a real-time automation bot and subscription pricing section.
